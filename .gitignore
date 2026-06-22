@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.vs/
+config.py
+test.py
+
+*.db
+
+.vscode/
+.idea/
+*.sln
+*.pyproj
