@@ -3,7 +3,7 @@ __pycache__/
 .vs/
 config.py
 test.py
-
+.env
 *.db
 
 .vscode/
